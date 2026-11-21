@@ -6,6 +6,11 @@ The official command-line tool for reading, validating, and converting YINI conf
 [![Full regression tests](https://github.com/YINI-lang/yini-cli/actions/workflows/run-regression-tests.yml/badge.svg)](https://github.com/YINI-lang/yini-cli/actions/workflows/run-regression-tests.yml)
 [![Package install smoke tests](https://github.com/YINI-lang/yini-cli/actions/workflows/package-install-smoke.yml/badge.svg)](https://github.com/YINI-lang/yini-cli/actions/workflows/package-install-smoke.yml)
 
+Useful links:
+- [Try YINI in Playground](https://yini-lang.org/playground/?utm_source=github&utm_campaign=yini_cli&utm_content=readme_useful_links&utm_medium=referral)
+- [This yini-cli on GitHub](https://github.com/YINI-lang/yini-cli)
+- [Report an Issue or give Feedback](https://github.com/YINI-lang/yini-cli/issues)
+
 ## Quick start
 
 Requires Node.js 22 or later. Install the CLI:
@@ -82,6 +87,12 @@ The [YINI specification](https://yini-lang.org/refs/specification?utm_source=git
 Report problems in [GitHub Issues](https://github.com/YINI-lang/yini-cli/issues) or use [Discussions](https://github.com/YINI-lang/yini-cli/discussions). For parser issues, include the YINI input, command, expected result, and actual result.
 
 This project is licensed under the Apache License 2.0; see [LICENSE](./LICENSE).
+
+## Links
+
+- [YINI Cheat Sheet](https://yini-lang.org/refs/yini-cheat-sheet/?utm_source=github&utm_campaign=yini_cli&utm_content=readme_links&utm_medium=referral)
+- [YINI Specification](https://yini-lang.org/refs/specification/?utm_source=github&utm_campaign=yini_cli&utm_content=readme_links&utm_medium=referral)
+- [YINI Demo Apps (source code)](https://github.com/YINI-lang/yini-demo-apps/tree/main)
 
 ---
 
