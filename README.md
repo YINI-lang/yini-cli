@@ -39,6 +39,11 @@ yini parse config.yini
 
 `get` prints `My App` without quotes. `validate` reports whether the file is valid. `parse` prints the complete document as formatted JSON. Parsing is lenient by default. Strict mode (`--strict`) requires exactly one top-level section and an `/END` line at the end of the file, along with other syntax checks.
 
+**Editor support:** For syntax highlighting in `.yini` files, install the
+[YINI Syntax Highlighting extension for VS Code](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting).
+For Notepad++ or an editor that supports TextMate grammars, see the
+[manual installation instructions](https://github.com/YINI-lang/yini-syntax-highlighting#usage).
+
 ## Commands
 
 | Command                        | What it does                                                                            |
