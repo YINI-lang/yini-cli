@@ -62,7 +62,7 @@ For Notepad++ or an editor that supports TextMate grammars, see the
 
 See the [get command reference](./docs/cli/get-command.md) for paths, stdin, and output details, and the [validate command reference](./docs/cli/validate-command.md) for directory and reporting options.
 
-When `parse` writes to a file, it skips an output file newer than the input file by default and avoids rewriting unchanged output. Use `--overwrite` to replace an existing output file even if it is newer, or `--no-overwrite` to fail if the output file exists.
+When `parse` writes to a file, it skips an output file newer than the input file by default and avoids rewriting unchanged output. Use `--overwrite` to replace an existing output file even if it is newer or unchanged, or `--no-overwrite` to fail if the output file exists.
 
 ### Parser 2.0 compatibility
 

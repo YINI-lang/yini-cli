@@ -31,3 +31,5 @@ lerna-debug.log*
 # Ignore generated nyc (Instanbul) coverage (test).
 coverage
 .nyc_output
+
+tests/temp/

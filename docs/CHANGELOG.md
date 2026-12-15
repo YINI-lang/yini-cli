@@ -2,6 +2,9 @@
 
 **Changelog** for `yini-cli`.
 
+## 2.0.1 - 2026 Dec
+- **Security:** Updated dependencies to address newly discovered vulnerabilities.
+
 ## 2.0.0 - 2026 Nov
 - Updated parsing to align with the YINI Specification RC 7 rules:
   * **Updated:** Upgraded `yini-parser` from `1.7.0` to `2.0.0`, adding escaped-string prefixes, multiline command strings, and parsing fixes.
